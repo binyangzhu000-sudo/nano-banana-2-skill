@@ -206,7 +206,7 @@ The CLI resolves the Gemini API key in priority order:
 
 Get a free key at [Google AI Studio](https://aistudio.google.com/apikey).
 
-For Atlas Cloud, use `ATLASCLOUD_API_KEY` or `--api-key` with `--provider atlas`. Create a key in the [Atlas Cloud console](https://www.atlascloud.ai/console/api-keys).
+For Atlas Cloud, use `ATLASCLOUD_API_KEY` or `--api-key` with `--provider atlas`. Create a key in the [Atlas Cloud console](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_medium=link&utm_campaign=nano-banana-2-skill).
 
 ```bash
 # Option 1: Environment variable

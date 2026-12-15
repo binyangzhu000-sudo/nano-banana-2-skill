@@ -198,4 +198,4 @@ The CLI resolves the Gemini API key in this order:
 
 Get a key at: https://aistudio.google.com/apikey
 
-With `--provider atlas`, the same priority applies to `--api-key` and `ATLASCLOUD_API_KEY`. Create an Atlas key at: https://www.atlascloud.ai/console/api-keys
+With `--provider atlas`, the same priority applies to `--api-key` and `ATLASCLOUD_API_KEY`. Create an Atlas key at: https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_medium=link&utm_campaign=nano-banana-2-skill
